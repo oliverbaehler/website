@@ -239,3 +239,13 @@ TenantOwners
 ValidatingAdmissionPolicy
 finalizers
 HelmRelease
+MCP
+WorkerPool
+kagent
+kagent's
+A2A
+grpcurl
+passthrough
+ModelConfig
+RemoteMCPServer
+ClusterRoleBindings
